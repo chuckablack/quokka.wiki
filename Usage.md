@@ -42,4 +42,11 @@ For certain features, it may be desirable to have the functionality run on a sys
 * Port scan
 * Traceroute
 
-Remote workers are discussed in greater detail [here](github.com/chuckablack/quokka/wiki/Usage/Workers).
+***
+In greater detail:
+
+* [Devices, hosts, services](https://github.com/chuckablack/quokka/wiki/DevicesHostsServices)
+* [Status, status summaries](https://github.com/chuckablack/quokka/wiki/Status)
+* [Packet capture, port scan, traceroute](https://github.com/chuckablack/quokka/wiki/Diagnostics)
+* [Config diff](https://github.com/chuckablack/quokka/wiki/ConfigDiff)
+* [Remote workers](https://github.com/chuckablack/quokka/wiki/RemoteWorkers)
