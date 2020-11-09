@@ -28,7 +28,7 @@ Quokka does a number of things, primarily with the following entities:
 * **Port scan:** For hosts, it is possible to do a port scan, which shows open ports, and attempts to discern useful information about the host it is scanning.
 * **Traceroute:** For devices, hosts, and services, it is possible to run a traceroute, which will present a picture of the route between the quokka server and whatever the destination is (device, host, service).
 
-### Configuration Differences
+### Checking device configuration and software version
 
 * **Config diff:** For devices, it is possible to perform a config diff. This process reads the configuration regularly from devices, storing it, and doing a diff just compares the current config, with previous configs, showing the first config with a difference.
 
