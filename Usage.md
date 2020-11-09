@@ -9,7 +9,7 @@ Quokka does a number of things, primarily with the following entities:
 * **Hosts**: anything on the network with an IP address, such as laptops, desktops, phones, tablets, even WiFi doorbells, outlets, TVs, etc.
 * **Services**: services such as HTTP, DNS, NTP, etc.
 
-### Auto-discovery versus configuration
+### Auto-discovery and configuration
 * **Devices** are configured by the user, and are monitored currently either through NAPALM or via NETCONF, using the ncclient library.
 * **Hosts** are automatically discovered, using a simple ping-sweep, currently only for the local subnet (but configuration of subnets to be discovered will probably be added soon), and are monitored using ping.
 * **Services** are configured by the user, and are monitored according to the service (e.g. HTTP is monitored by making an HTTP request, DNS via making a DNS request, etc.)
