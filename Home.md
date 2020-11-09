@@ -8,7 +8,15 @@ Welcome to the quokka wiki! In which will be described both the **usage** of quo
 
 This documentation is separated into the two main sections, "Usage" and "Composition". In Usage you will see how to use quokka - what it can do, how to make it do it, how to look at what it has done, etc. In Composition you will see how quokka has been built - it is a simple but reasonably useful tool, and more importantly, I'm hoping it will be useful to those of you who wish to gain knowledge and expertise in software development, so that you too may become a proficient developer of quality code.
 
-Let's begin. Here are the links to the Usage and Composition sections of this documentation:
+Here's an example of quokka's "devices" screen:
+
+[[images/devices.png]]
+
+Here's an another example of a quokka screen, showing a traceroute from this location, to google's nameserver:
+
+[[images/traceroute.png]]
+
+Let's begin looking into quokka. Here are the links to the Usage and Composition sections of this documentation:
 
 * [**Usage**](https://github.com/chuckablack/quokka/wiki/Usage)
 * [**Composition**](https://github.com/chuckablack/quokka/wiki/Composition)
