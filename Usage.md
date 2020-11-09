@@ -19,4 +19,10 @@ Quokka does a number of things, primarily with the following entities:
 * **Hosts** are continually monitored, currently on 5 minute intervals, for availability and response time. In addition to this, quokka summarizes these values hourly, and records the hourly average response time and availability. Quokka currently has arbitrary SLA values set, which are displayed, and events generated, for whether the SLA is being met or not.
 * **Servcies** are continually monitored, currently on 5 minute intervals, for availability and response time. In addition to this, quokka summarizes these values hourly, and records the hourly average response time and availability. Quokka currently has arbitrary SLA values set, which are displayed, and events generated, for whether the SLA is being met or not.
 
+### On-demand diagnostics
+* **Packet capture:** For devices, hosts, and services, it is possible to initiate packet capture, to see what is going on on the network. Be aware that the packet capture only sees what your quokka server can see (e.g. promiscuous mode helps). You can have remote workers perform this function (see below).
+* **Port scan:** For hosts, it is possible to do a port scan, which shows open ports, and attempts to discern useful information about the host it is scanning.
+* **Traceroute:** For devices, hosts, and services, it is possible to run a traceroute, which will present a picture of the route between the quokka server and whatever the destination is (device, host, service).
+
+### Remote workers
 
