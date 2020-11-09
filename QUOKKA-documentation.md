@@ -11,4 +11,4 @@ This documentation is separated into the two main sections, "Usage" and "Composi
 Let's begin. Here are the links to the Usage and Composition sections of this documentation:
 
 * [Quokka](https://github.com/chuckablack/quokka/wiki/Usage)
-* [Composition](https://github.com/chuckablack/quokka/wiki/Composition
+* [Composition](https://github.com/chuckablack/quokka/wiki/Composition)
