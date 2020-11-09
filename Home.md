@@ -10,5 +10,5 @@ This documentation is separated into the two main sections, "Usage" and "Composi
 
 Let's begin. Here are the links to the Usage and Composition sections of this documentation:
 
-Usage
-Composition
+* Usage
+* Composition
