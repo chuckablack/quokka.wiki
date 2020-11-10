@@ -16,6 +16,18 @@ For devices, hosts, and services, quokka can perform packet captures. The follow
 
 [[images/capture.png]]
 
+There are some important points about packet capture to be aware of:
+
+* The user must press the "START CAPTURE" button to initiate the capture. I.e. the capture doesn't start automatically, you must press the button.
+* It will take a while for packets to begin to appear - remember that this is a web interface, and as you can see at the top of the screen, in the "Time until refresh", the screen is only updated every minutes.
+* There may be limited packets captured - remember that quokka can only capture what it can see.
+
+In addition, the specifics of what is captured depends on the place from where the capture was initiated:
+* For devices, packets that match the IP address of the device are captured.
+* For hosts, packets that match the IP address of the host are captured.
+* For services, packets that match the service's TCP/UDP port are captured. Note that we don't also filter based on the 'target', since this may be either a hostname, or may not even apply.
+
+Regarding the table itself, we display the time, Ethernet source/destination, IP source/destination, protocol, and source/destination port. You can click the arrow at the far left of the screen, to expand and see the details of the specific packet.
 
 ***
 
