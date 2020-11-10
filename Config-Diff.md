@@ -4,6 +4,8 @@ Instead, the way it works is thus: Quokka periodically (e.g. every hour or every
 
 > _Note to self: I should check the configuration when I read it, against the previous, and if it is the same, remove the previous, as it is unnecessary. This way I can keep way more versions, and greatly reduce storage requirements on the DB._
 
+Then, when the user invokes the 'config diff' action, quokka goes to the DB, and compares the most recent configuration, against all other configurations, in descending order based on date. When it finds the first configuration that isn't exactly the same as the first one, it stops, and sends both configurations back to the quokka UI. The quokka UI then presents the two configurations side-by-side, as shown in the image below, highlighting lines which are different.
+
 ***
 
 [[images/config-diff.png]]
