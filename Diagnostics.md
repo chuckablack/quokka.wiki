@@ -56,4 +56,10 @@ The information presented in the port scan output comes directly from nmap, the 
 
 ***
 
+###Trace Route
+
+Traceroute can be initiated for devices, hosts, or services. Traceroute determines the layer 3 path to the destination device, host, or service; if there are no router hopes (e.g. the host is in your local network), then the result will be empty. If however, the destination is something like a service (e.g. www.google.com), or a Cisco sandbox device (in the cloud), then the results can be quite interesting.
+
 [[images/traceroute.png]]
+
+In the example above, I have done a traceroute to Google's nameserver, 8.8.8.8. The first set of routers represents my own ISP (Frontier), and from there it apparently goes directly to the Google nameserver. This is not surprising actually, since you'd want multiple instances of your nameserver to have information cached, and be located as near as possible to the requesting users.
