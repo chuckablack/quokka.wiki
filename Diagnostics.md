@@ -31,8 +31,27 @@ Regarding the table itself, we display the time, Ethernet source/destination, IP
 
 ***
 
+### Port Scan
+
+For hosts only, it is possible to do a port scan. There are two types of port scan:
+
+* The leftmost portscan button initiates a simple TCP port scan, which doesn't require sudo privileges, and does not require a separate process ('worker') to perform the action. The result is a list of the open TCP ports.
+* The rightmost portscan button initiates an extended port scan, which will end up being processed by the separate process. This scan examines the host and attempts to determine the OS, and also performs a deeper and more involved scan of potentially open ports on the host.
+
+> _Note: Unlike packet capture, the port scanning will commence when you click on the button on the hosts list. As the popup window says, it may take a while to get the results, depending entirely on how long it takes nmap to complete the process. I have observed it to be as quick as a few seconds, or as long as a minute or more.
+
+The following images are two captures of all the information retrieved from an extended port scan of a Windows laptop.
+
 [[images/portscan-1.png]]
 [[images/portscan-2.png]]
+
+The information presented in the port scan output comes directly from nmap, the library used to perform the scan. It includes (not an exhaustive list):
+
+* **command_line**: This is the actual command line that was used to initiate the nmap scan.
+* **addresses**: The IP and MAC addresses for the host.
+* **hostnames**: The hostnames that nmap discovered for the host.
+* **osmatch**: This is information about the attempts to match the scan information nmap received, to an actual OS. There may be multiple items in this section, each with a probability.
+* **tcp**: This is information about each of the ports that nmap determined were open, with associated information about each.
 
 
 ***
