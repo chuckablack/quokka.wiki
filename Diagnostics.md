@@ -38,7 +38,7 @@ For hosts only, it is possible to do a port scan. There are two types of port sc
 * The leftmost portscan button initiates a simple TCP port scan, which doesn't require sudo privileges, and does not require a separate process ('worker') to perform the action. The result is a list of the open TCP ports.
 * The rightmost portscan button initiates an extended port scan, which will end up being processed by the separate process. This scan examines the host and attempts to determine the OS, and also performs a deeper and more involved scan of potentially open ports on the host.
 
-> _Note: Unlike packet capture, the port scanning will commence when you click on the button on the hosts list. As the popup window says, it may take a while to get the results, depending entirely on how long it takes nmap to complete the process. I have observed it to be as quick as a few seconds, or as long as a minute or more.
+> _Note: Unlike packet capture, the port scanning will commence when you click on the button on the hosts list. As the popup window says, it may take a while to get the results, depending entirely on how long it takes nmap to complete the process. I have observed it to be as quick as a few seconds, or as long as a minute or more._
 
 The following images are two captures of all the information retrieved from an extended port scan of a Windows laptop.
 
