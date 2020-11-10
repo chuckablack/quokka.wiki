@@ -16,9 +16,10 @@ The fields in this table are:
 * **Hostname**: This is the hostname used to communicate with the device. (configured)
 * **Vendor:OS**: This is the device vendor and OS. (configured)
 * **IP Address**: This is the IP address that was discovered for the device.
-* **CPU%**: This is the most recent CPU utilization retrieved from the device.
-* **Memory%**: This is the most recent Memory utilization retrieved from the device.
-* **Rsp Time**: This is the response time, in seconds, that it took to communicate with the device. For SSH and NETCONF devices
+* **CPU%**: This is the most recent CPU utilization retrieved or sent from the device.
+* **Memory%**: This is the most recent Memory utilization retrieved or sent from the device.
+* **Rsp Time**: This is the response time, in seconds, that it took to for communication with the device to occur.
+* **Last Checked**: This is a timestamp when the device was last heard from.
 
 
 ***
