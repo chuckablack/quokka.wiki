@@ -36,10 +36,6 @@ Quokka does a number of things, primarily with the following entities:
 
 Quokka has an event log and display, which shows events that have occurred, including things such as unavailability of devices, hosts, and services, and also SLA violations for services.
 
-The following image shows a quokka event log:
-
-[[images/events.png]]
-
 ***
 
 ### Remote workers
@@ -57,4 +53,5 @@ In greater detail:
 * [Status, status summaries](https://github.com/chuckablack/quokka/wiki/Status)
 * [Packet capture, port scan, traceroute](https://github.com/chuckablack/quokka/wiki/Diagnostics)
 * [Config diff](https://github.com/chuckablack/quokka/wiki/Config-Diff)
+* [Events](https://github.com/chuckablack/quokka/wiki/Events)
 * [Remote workers](https://github.com/chuckablack/quokka/wiki/Remote-Workers)
