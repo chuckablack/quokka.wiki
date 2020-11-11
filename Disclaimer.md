@@ -9,3 +9,5 @@ On to the disclaimers:
 * **Enhancements**: I'm totally happy to accept suggestions for new features or enhancements to existing features. Just adhere to my comment on the bullet above (civility).
 
 But most importantly, it bears repeating that I created this as an example, for people learning programming to be able to use to improve their skills in this area. Understand that perhaps as you compare quokka to other _real_ products, whose intentions are different from those of quokka.
+
+**That said, please take time to examine the capabilities of quokka, look at its tables, graphs, diagnostic capabilities, etc., and enjoy**
