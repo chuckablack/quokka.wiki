@@ -40,7 +40,11 @@ Quokka has an event log and display, which shows events that have occurred, incl
 
 ### Configuration
 
-There are a number of configuration files that provide information to quokka which allows it to run and monitor the items of interest to the user.
+There are a number of configuration files that provide information to quokka which allows it to run and monitor the items of interest to the user. These configuration files are in YAML format They include:
+
+* Configuration of devices and services
+* Details for diagnostic functions which can be run 'remotely', such as the monitors for doing packet capture, port scanning, and traceroute. However, if you are running these locally (as you will be at first), then **no configuration of these files is required**.
+* Configuration of remote workers, although if these are running locally (as initially), then **no configuration of workers is required**.
 
 ***
 
