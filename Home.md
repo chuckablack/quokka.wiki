@@ -2,9 +2,13 @@ Welcome to the quokka wiki! In which will be described both the **usage** of quo
 
 ***
 
-**For education purposes:** I want to reiterate the fact that quokka has been, and is being, built for the purpose of education - helping people who want to learn software development, to become proficient in this skill. Consequently, in building quokka, there are times when I have chosen a simpler approach, rather than a more 'advanced' method, for the purposes of demonstrating skills to those who are less proficient at programming. In addition, quokka is really more of a 'prototype', or a demonstration of how a particular feature might be implemented. Please remember to take it as such.
+>**For education purposes:** I want to reiterate the fact that quokka has been, and is being, built for the purpose of education - helping people who want to learn software development, to become proficient in this skill. Consequently, in building quokka, there are times when I have chosen a simpler approach, rather than a more 'advanced' method, for the purposes of demonstrating skills to those who are less proficient at programming. In addition, quokka is really more of a 'prototype', or a demonstration of how a particular feature might be implemented. Please remember to take it as such.
 
 ***
+
+In addition, I really hope you will read the following disclaimers, which say something more about the initial purpose of quokka, and including future plans for enhancements, changes, defect fixes, etc.
+
+### Please read this first: [Disclaimer](https://github.com/chuckablack/quokka/wiki/Disclaimer)
 
 This documentation is separated into the two main sections, "Usage" and "Composition". In Usage you will see how to use quokka - what it can do, how to make it do it, how to look at what it has done, etc. In Composition you will see how quokka has been built - it is a simple but reasonably useful tool, and more importantly, I'm hoping it will be useful to those of you who wish to gain knowledge and expertise in software development, so that you too may become a proficient developer of quality code.
 
