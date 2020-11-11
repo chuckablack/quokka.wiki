@@ -48,5 +48,5 @@ In greater detail:
 * [Devices, hosts, services](https://github.com/chuckablack/quokka/wiki/Devices-Hosts-Services)
 * [Status, status summaries](https://github.com/chuckablack/quokka/wiki/Status)
 * [Packet capture, port scan, traceroute](https://github.com/chuckablack/quokka/wiki/Diagnostics)
-* [Config Diff](https://github.com/chuckablack/quokka/wiki/Config-Diff)
-* Remote workers
+* [Config diff](https://github.com/chuckablack/quokka/wiki/Config-Diff)
+* [Remote workers](https://github.com/chuckablack/quokka/wiki/Remote-Workers)
