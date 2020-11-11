@@ -32,6 +32,14 @@ Quokka does a number of things, primarily with the following entities:
 
 * **Config diff:** For devices, it is possible to perform a config diff. This process reads the configuration regularly from devices, storing it, and doing a diff just compares the current config, with previous configs, showing the first config with a difference.
 
+### Events
+
+Quokka has an event log and display, which shows events that have occurred, including things such as unavailability of devices, hosts, and services, and also SLA violations for services.
+
+The following image shows a quokka event log:
+
+[[images/events.png]]
+
 ***
 
 ### Remote workers
