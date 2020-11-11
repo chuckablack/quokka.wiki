@@ -6,7 +6,7 @@ Welcome to the quokka wiki! In which will be described both the **usage** of quo
 
 ***
 
-In addition, I really hope you will read the following disclaimers, which say something more about the initial purpose of quokka, and including future plans for enhancements, changes, defect fixes, etc.
+In addition, I really hope you will read the following disclaimers, which say something more about the initial purpose of quokka, and perspective on enhancements, changes, defect fixes, etc.
 
 ### Please read this first: [Disclaimer](https://github.com/chuckablack/quokka/wiki/Disclaimer)
 
