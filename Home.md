@@ -18,5 +18,5 @@ Here's an another example of a quokka screen, showing a traceroute from this loc
 
 Let's begin looking into quokka. Here are the links to the Usage and Composition sections of this documentation:
 
-* [**Usage**](https://github.com/chuckablack/quokka/wiki/Usage)
+* [**Implementation**](https://github.com/chuckablack/quokka/wiki/Usage)
 * [**Composition**](https://github.com/chuckablack/quokka/wiki/Composition)
