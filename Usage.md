@@ -42,7 +42,7 @@ Quokka has an event log and display, which shows events that have occurred, incl
 
 There are a number of configuration files that provide information to quokka which allows it to run and monitor the items of interest to the user. These configuration files are in YAML format They include:
 
-* Configuration of devices and services
+* Configuration of devices and services. Note that if you just want to check out quokka, then **no configuration of these files is required**, as the devices will be Cisco's sandbox always-available devices, and the DNS, HTTP, and NTP services should be accessible from anywhere.
 * Details for diagnostic functions which can be run 'remotely', such as the monitors for doing packet capture, port scanning, and traceroute. However, if you are running these locally (as you will be at first), then **no configuration of these files is required**.
 * Configuration of remote workers, although if these are running locally (as initially), then **no configuration of workers is required**.
 
@@ -65,4 +65,5 @@ In greater detail:
 * [Packet capture, port scan, traceroute](https://github.com/chuckablack/quokka/wiki/Diagnostics)
 * [Config diff](https://github.com/chuckablack/quokka/wiki/Config-Diff)
 * [Events](https://github.com/chuckablack/quokka/wiki/Events)
+* [Configuration](https://github.com/chuckablack/quokka/wiki/Configuration)
 * [Remote workers](https://github.com/chuckablack/quokka/wiki/Remote-Workers)
