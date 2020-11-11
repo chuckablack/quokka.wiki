@@ -38,6 +38,12 @@ Quokka has an event log and display, which shows events that have occurred, incl
 
 ***
 
+### Configuration
+
+There are a number of configuration files that provide information to quokka which allows it to run and monitor the items of interest to the user.
+
+***
+
 ### Remote workers
 
 For certain features, it may be desirable to have the functionality run on a system other than the quokka server. For these cases, quokka supports what it calls "remote workers". These are small programs that listen for commands from the quokka to perform certain functions, and to return the results. The following functions have remote worker capability:
@@ -47,6 +53,7 @@ For certain features, it may be desirable to have the functionality run on a sys
 * Traceroute
 
 ***
+
 In greater detail:
 
 * [Devices, hosts, services](https://github.com/chuckablack/quokka/wiki/Devices-Hosts-Services)
