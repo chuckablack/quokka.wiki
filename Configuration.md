@@ -13,3 +13,5 @@ The configuration files for performing 'diagnostic' functions are as follows:
 * **quokka/quokka/data/portscanmonitors.yaml**: This file defines the 'monitors', aka 'workers', that will be used for doing extended port scan. By default, everything goes to the local portscan worker.
 * **quokka/quokka/data/traceroutemonitors.yaml**: This file defines the 'monitors', aka 'workers', that will be used for doing traceroute. By default, everything goes to the local traceroute worker.
 * **quokka/quokka/data/workers.yaml**: This file defines the remote workers. By default, the local workers are used, and everything goes through them, so no truly 'remote' workers are required.
+
+As indicated by the file names given above, these configurations are stored in the directory path quokka/quokka/data/*.yaml . Note that **these files are only read at quokka startup time**, so if you make a change, you will need to stop and restart quokka.
