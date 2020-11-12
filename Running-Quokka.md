@@ -28,9 +28,7 @@ All quokka applications will run and send output to the same terminal. In order 
 You can invoke these as follows, from the quokka directory:
 
 `./run-quokka.sh`
-
 `./run-ui.sh`
-
 `./run-workers.sh`
 
 
