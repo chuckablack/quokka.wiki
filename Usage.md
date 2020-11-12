@@ -67,6 +67,14 @@ When quokka is running, there are two main applications at work:
 * **Quokka server**: The quokka server is the "main" quokka application. is written  in **Python**.
 * **Quokka UI**: The quokka UI is the functionality that makes the nifty user interface work. It is written in **Javascript**.
 
+All quokka components can be run independently, but there are scripts to run subsets of the functionality. The simplest one is called 'run-all.sh', and running this will do the following:
+
+* Start the quokka server
+* Start the quokka UI
+* Start the 'remote workers' (which by default are running locally)
+
+There is also a script called 'stop-all.sh', which will stop all quokka components.
+
 ***
 
 In greater detail:
