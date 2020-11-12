@@ -19,3 +19,12 @@ Lastly, quokka stores data about devices, hosts, and services, and their status,
 The following image shows the general design of quokka:
 
 [[images/quokka-overview.png]]
+
+As mentioned earlier, quokka benefits from open source software for much of its functionality. Below is a partial list of the open source code used by quokka:
+
+* **Flask**: Flask is the main web application framework, in which quokka runs. That means that Flask provides the web server, and provides a framework for the implementation of REST APIs, that are used by the quokka UI, as well as by workers, and even by devices.
+* **SQL Alchemy**: SQL Alchemy is the database framework used by quokka, which allows quokka to attach to an SQL database (we are using PostgreSQL). Information about devices, hosts, and services, status information, summaries, events, packet captures, etc. are all stored in the DB.
+* **NAPALM**: For communication with certain devices, quokka uses NAPALM, which provides a higher-level abstraction of basic networking functions such as getting configs, ARP tables, traffic data, etc., using a single interface. NAPALM translates requests into the appropriate SSH or NETCONF requests and responses.
+* **ncclient**: Sometimes NAPALM doesn't support NETCONF where it might be desired, so quokka has the ability to do certain things via the ncclient library.
+* **scapy**: Fortunately, "scapy" is easier to use than pronounce (I'm still not sure which is correct). Scapy is a useful set of Python functions for doing things such as packet capture and traceroute (which quokka uses), and even goes so far as to allow injecting packets into the network.
+* **nmap**: Nmap is a tool, like scapy, that allows quokka to perform functions very similar to what scapy does. For quokka, we are using nmap for port scanning.
