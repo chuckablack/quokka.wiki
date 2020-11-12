@@ -34,6 +34,22 @@ Quokka does a number of things, primarily with the following entities:
 
 ***
 
+### Events
+
+Quokka has an event log and display, which shows events that have occurred, including things such as unavailability of devices, hosts, and services, and also SLA violations for services.
+
+***
+
+### Configuration
+
+There are a number of configuration files that provide information to quokka which allows it to run and monitor the items of interest to the user. These configuration files are in YAML format They include:
+
+* Configuration of devices and services. Note that if you just want to check out quokka, then **no configuration of these files is required**, as the devices will be Cisco's sandbox always-available devices, and the DNS, HTTP, and NTP services should be accessible from anywhere.
+* Details for diagnostic functions which can be run 'remotely', such as the monitors for doing packet capture, port scanning, and traceroute. However, if you are running these locally (as you will be at first), then **no configuration of these files is required**.
+* Configuration of remote workers, although if these are running locally (as initially), then **no configuration of workers is required**.
+
+***
+
 ### Remote workers
 
 For certain features, it may be desirable to have the functionality run on a system other than the quokka server. For these cases, quokka supports what it calls "remote workers". These are small programs that listen for commands from the quokka to perform certain functions, and to return the results. The following functions have remote worker capability:
@@ -43,10 +59,31 @@ For certain features, it may be desirable to have the functionality run on a sys
 * Traceroute
 
 ***
+
+### Running quokka
+
+When quokka is running, there are two main applications at work:
+
+* **Quokka server**: The quokka server is the "main" quokka application. is written  in **Python**.
+* **Quokka UI**: The quokka UI is the functionality that makes the nifty user interface work. It is written in **Javascript**.
+
+All quokka components can be run independently, but there are scripts to run subsets of the functionality. The simplest one is called 'run-all.sh', and running this will do the following:
+
+* Start the quokka server
+* Start the quokka UI
+* Start the 'remote workers' (which by default are running locally)
+
+There is also a script called 'stop-all.sh', which will stop all quokka components.
+
+***
+
 In greater detail:
 
 * [Devices, hosts, services](https://github.com/chuckablack/quokka/wiki/Devices-Hosts-Services)
 * [Status, status summaries](https://github.com/chuckablack/quokka/wiki/Status)
 * [Packet capture, port scan, traceroute](https://github.com/chuckablack/quokka/wiki/Diagnostics)
 * [Config diff](https://github.com/chuckablack/quokka/wiki/Config-Diff)
+* [Events](https://github.com/chuckablack/quokka/wiki/Events)
+* [Configuration](https://github.com/chuckablack/quokka/wiki/Configuration)
 * [Remote workers](https://github.com/chuckablack/quokka/wiki/Remote-Workers)
+* [Running quokka](https://github.com/chuckablack/quokka/wiki/Running-Quokka)
