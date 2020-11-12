@@ -60,6 +60,15 @@ For certain features, it may be desirable to have the functionality run on a sys
 
 ***
 
+### Running quokka
+
+When quokka is running, there are two main applications at work:
+
+* **Quokka server**: The quokka server is the "main" quokka application. is written  in **Python**.
+* **Quokka UI**: The quokka UI is the functionality that makes the nifty user interface work. It is written in **Javascript**.
+
+***
+
 In greater detail:
 
 * [Devices, hosts, services](https://github.com/chuckablack/quokka/wiki/Devices-Hosts-Services)
@@ -69,3 +78,4 @@ In greater detail:
 * [Events](https://github.com/chuckablack/quokka/wiki/Events)
 * [Configuration](https://github.com/chuckablack/quokka/wiki/Configuration)
 * [Remote workers](https://github.com/chuckablack/quokka/wiki/Remote-Workers)
+* [Running quokka](https://github.com/chuckablack/quokka/wiki/Running-Quokka)
