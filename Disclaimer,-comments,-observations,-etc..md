@@ -10,4 +10,6 @@ On to the disclaimers:
 
 But most importantly, it bears repeating that I created this as an example, for people learning programming to be able to use to improve their skills in this area. Understand that perhaps as you compare quokka to other _real_ products, whose intentions are different from those of quokka.
 
-**That said, please take time to examine the capabilities of quokka, look at its tables, graphs, diagnostic capabilities, etc., and enjoy**
+And finally: Quokka isn't done yet! By that I mean that I am having quite a bit of fun adding features to quokka, enhancing existing features in quokka, discovering issues and fixing them, etc. At this point, I have no intention of stopping. So, you can expect me to continue to enhance this thing - in fact, during the course of writing all this documentation, I've thought of a couple cool new things to add.
+
+**So, please take time to examine the capabilities of quokka, look at its tables, graphs, diagnostic capabilities, etc., and hopefully, investigate the code that makes it happen, and use it and other Python trainings (e.g. "52 weeks of Python") to become an accomplished programmer yourself!**
