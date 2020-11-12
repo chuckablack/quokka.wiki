@@ -28,3 +28,7 @@ As mentioned earlier, quokka benefits from open source software for much of its 
 * **ncclient**: Sometimes NAPALM doesn't support NETCONF where it might be desired, so quokka has the ability to do certain things via the ncclient library.
 * **scapy**: Fortunately, "scapy" is easier to use than pronounce (I'm still not sure which is correct). Scapy is a useful set of Python functions for doing things such as packet capture and traceroute (which quokka uses), and even goes so far as to allow injecting packets into the network.
 * **nmap**: Nmap is a tool, like scapy, that allows quokka to perform functions very similar to what scapy does. For quokka, we are using nmap for port scanning.
+
+The following image shows how some of these open source libraries are used in quokka:
+
+[[images/quokka-open-source.png]]
