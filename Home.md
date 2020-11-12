@@ -10,7 +10,7 @@ Welcome to the quokka wiki! In which will be described both the **usage** of quo
 
 In addition, I really hope you will read the following disclaimers, which say something more about the initial purpose of quokka, and perspective on enhancements, changes, defect fixes, etc.
 
-### Please read this first: [Disclaimer, comments, observations, etc.](https://github.com/chuckablack/quokka/wiki/Disclaimer)
+### Please read this first: [Disclaimer, comments, observations, etc.](https://github.com/chuckablack/quokka/wiki/Disclaimer,-comments,-observations,-etc.)
 
 This documentation is separated into the two main sections, "Usage" and "Implementation". In Usage you will see how to use quokka - what it can do, how to make it do it, how to look at what it has done, etc. In Implementation you will see how quokka has been built - it is a simple but reasonably useful tool, and more importantly, I'm hoping it will be useful to those of you who wish to gain knowledge and expertise in software development, so that you too may become a proficient developer of quality code.
 
