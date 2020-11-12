@@ -27,9 +27,16 @@ All quokka applications will run and send output to the same terminal. In order 
 
 You can invoke these as follows, from the quokka directory:
 
-`./run-quokka.sh`
-`./run-ui.sh`
-`./run-workers.sh`
+`./run-quokka.sh`  
+`./run-ui.sh`  
+`./run-workers.sh`  
+
+Stopping these components is possible as follows:
+
+* quokka: From the terminal running quokka, hit ctrl-C twice
+* quokka-ui: From the terminal running the quokka UI, hit ctrl-C
+* workers: The easiest way is to run the stop-workers.sh script:
+`./stop-workers.sh`
 
 
 
