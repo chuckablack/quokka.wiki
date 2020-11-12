@@ -38,6 +38,14 @@ Stopping these components is possible as follows:
 * workers: The easiest way is to run the stop-workers.sh script:
 `./stop-workers.sh`
 
+For those interested, the actual commands that cause quokka components to run, which you can see if you examine these scripts, are as follows:
+
+* **quokka**: To run quokka, we invoke flask from the quokka directory with the command `flask run --host=0.0.0.0`
+* **quokka-ui**: To run the quokka UI, we run something called 'npm', with the command `npm start`
+* **workers**: To run the workers, we call python directly, e.g. `sudo python3 quokka/workers/quokka_worker.py` with a bunch of parameters
+
+More detail on these can be found in the Implementation section of this documentation, via training videos, etc. **For starting out, it is easiest just to execute the run-all.sh script**
+
 
 
 
