@@ -27,3 +27,11 @@ Once these startup functions complete, quokka is done initializing, and is runni
 ### Quokka ongoing operation
 
 At this point, Quokka has been initialized: the database is started and ready to use, the REST API is started and ready to be called, and the threads have been started and will proceed at their own pace.
+
+So, as alluded to in the sentence above, the following actions will cause quokka to 'wake up' and perform work:
+
+* **REST APIs**: Quokka has multiple types of REST APIs:
+  * UI: Quokka has a full set of REST APIs for allowing the UI to get information about devices, hosts, services, status, summaries, etc.
+  * Worker: Quokka workers send heartbeat messages to Quokka, letting quokka know it is alive, and in some cases, retrieving commands to execute
+  * Capture/Portscan/Traceroute: Quokka receive results of packet captures, port scans, and traceroutes, via this REST API
+  * Device: Certain device types, e.g. my simulated SDWAN devices, can communicate only using the REST API, sending heartbeats, receiving commands, etc.
