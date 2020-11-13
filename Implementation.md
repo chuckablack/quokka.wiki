@@ -39,6 +39,7 @@ The following image shows how some of these open source libraries are used in qu
 
 There are a number of topics to be explored regarding quokka's implementation, such as:
 
+* [Operational overview](https://github.com/chuckablack/quokka/wiki/Operations-Overview)
 * [Discovery](https://github.com/chuckablack/quokka/wiki/Discovery)
 * Device communication (NAPALM, ncclient, HTTP)
 * Device monitoring threads (device status and compliance)
