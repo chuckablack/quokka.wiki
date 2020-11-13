@@ -32,3 +32,14 @@ As mentioned earlier, quokka benefits from open source software for much of its 
 The following image shows how some of these open source libraries are used in quokka:
 
 [[images/quokka-open-source.png]]
+
+There are a number of topics to be explored regarding quokka's implementation, such as:
+
+* Discovery
+* Device communication (NAPALM, ncclient, HTTP)
+* Device monitoring threads (device status and compliance)
+* Host monitoring thread
+* Service monitoring thread (HTTP, DNS, NTP)
+* REST API (user interface, devices, workers)
+* Database tables (devices, hosts, services, status, summaries, configurations, workers, diagnostics replies)
+* Worker communication (messaging e.g. rabbitmq, HTTP)
