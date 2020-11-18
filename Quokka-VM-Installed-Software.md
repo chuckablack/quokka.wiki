@@ -1,3 +1,7 @@
+**This is for advanced users**, who are comfortable with the whole software development thing, and are interested in how I created the VM on which Quokka is running.
+
+However, even if you are new to this, you will be able to appreciate how much open source software is out there, and available for use in creating Python applications like quokka.
+
 Here's a list of all the software that is installed and used by Quokka:
 
 **apt**:  
@@ -35,27 +39,27 @@ Here's a list of all the software that is installed and used by Quokka:
 `sudo pip3 install scapy2dict`  
 `sudo pip3 install python-nmap`  
 
-**snap**
-(kali) 
-sudo systemctl start snapd
-sudo systemctl enable snapd
-sudo systemctl start apparmor
-sudo systemctl enable apparmor
-snap install pycharm-community --classic
-snap install webstorm --classic
+**snap**  
+(kali)   
+`sudo systemctl start snapd`  
+`sudo systemctl enable snapd`  
+`sudo systemctl start apparmor`  
+`sudo systemctl enable apparmor`  
+`snap install pycharm-community --classic`  
+`snap install webstorm --classic`  
 
-**npm**
-npm install npx
-npm install react
-npm install react-dom
-npm install typography
-npm install @material-ui/core
-npm install @material-ui/icons
-npm install react-scripts (do this from your react UI directory, e.g. quokka/quokka-ui)
-npm install react-vis
-npm install material-table
-npm install typeface-roboto
-npm install react-diff-viewer
+**npm**  
+`npm install npx`  
+`npm install react`  
+`npm install react-dom`  
+`npm install typography`  
+`npm install @material-ui/core`  
+`npm install @material-ui/icons`  
+`npm install react-scripts (do this from your react UI directory, e.g. quokka/quokka-ui)`  
+`npm install react-vis`  
+`npm install material-table`  
+`npm install typeface-roboto`  
+`npm install react-diff-viewer`  
 
 **postgres**:
 sudo service postgresql start
