@@ -1,3 +1,10 @@
 **Hosts** are discovered automatically by quokka. There are a number of ways that this might be accomplished - e.g. both _scapy_ and _nmap_ have various auto-discovery methods.
 
-However, I chose to implement this discovery process as a simple ping through all IP addresses in the subnet (aka 'ping sweep').
+However, I chose to implement this discovery process as a simple ping through all IP addresses in the subnet (aka 'ping sweep'). This seemed to be the best for teaching purposes, and it has been around for a long time (the first 'discovery' I implemented was in about 1990!), and is still used in many solutions.
+
+Here are some notes about the host discovery process in quokka:
+
+* **Hosts**: Remember that 'discovery' is for discovering hosts. At this time, quokka does not discover devices as such.
+* **Devices**: That said, quokka may discover IP addresses that are actually devices. Quokka doesn't care, and treats it like a normal host. Of course quokka could interrogate the 'host' to see e.g. if it supports SNMP, NETCONF, or if it has already been configured in 'devcies.yaml', and ignore it. It just doesn't do that, at this time.
+* **MAC addresses**: Quokka reads its arp table at the beginning of each discovery cycle, and uses that to add the MAC address to devices, where appropriate. It reads this via the 'python_arptable' package.
+* **Finding the local subnet**: When it runs, quokka discovery queries the socket library to determine its own IP address, and then uses the ipaddress package to get the subnet address for the local subnet.
