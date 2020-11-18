@@ -29,4 +29,4 @@ Let's begin looking into quokka. Here are the links to the Usage and Implementat
 
 Additionally, if you are interested in how I built the Quokka VM - in other words, the software that I loaded onto the system, which serves to perform functionality that quokka uses (flask, sqlalchemy, react, etc.), you can find a link to the current list below:
 
-* [**Quokka VM: installed software**]()
+* [**Quokka VM: installed software**](https://github.com/chuckablack/quokka/wiki/Quokka-VM-Installed-Software)
