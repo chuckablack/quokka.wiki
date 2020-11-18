@@ -10,3 +10,7 @@ Here are some notes about the host discovery process in quokka:
 * **Finding the local subnet**: When it runs, quokka discovery queries the socket library to determine its own IP address, and then uses the ipaddress package to get the subnet address for the local subnet.
 * **Finding the hostname**: Quokka also uses the sockets library to get the hostname of any IPs that respond to our ping. The sockets function called is 'gethostbyname'.
 * **Adding vs updating**: When it finds a device, quokka queries the database to see if this host has already been discovered. It does this by searching for a host with a matching IP address *and* hostname. If a match is found, the DB entry is updated (e.g. availability, response time, last heard). If not found, the new host is added to the DB.
+
+> _Yes I realize that this means that if a host goes away, loses its lease on an IP address, gets a new one, it will be discovered again. Doing more requires interrogating the host, to determine if it is the same one, and that isn't something that quokka is doing at the moment._
+
+* **Interval**: Host discovery has an 'interval' at which it runs. I use the term 'interval' loosely, because it isn't really that - the 'interval' is really just the time it will wait, until starting the next discovery cycle. I did this for simplicity - since quokka is for teaching - and to not complicate things. There are many ways to improve this, to make a true 'interval', and that may be done in the future (along with multi-threaded discovery, e.g.).
