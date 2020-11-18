@@ -61,30 +61,26 @@ Here's a list of all the software that is installed and used by Quokka:
 `npm install typeface-roboto`  
 `npm install react-diff-viewer`  
 
-**postgres**:
-sudo service postgresql start
-sudo -u postgres createuser --interactive
-... role ...: quokka (needs to match username on system)
-
+**postgres**:  
+`sudo service postgresql start`  
+`sudo -u postgres createuser --interactive`  
+`... role ...: quokka (needs to match username on system)`  
+`... superuser ...: y`  
+`sudo -u postgres createdb quokka`  
+`createdb quokka`  
  
-
-... superuser ...: y
+**flask**  
+`edit .bashrc (e.g. vi .bashrc)`  
+add:  
+`export FLASK_APP=quokka`  
  
-sudo -u postgres createdb quokka
-createdb quokka
- 
-**flask**
-edit .bashrc (e.g. vi .bashrc)
-add:
-export FLASK_APP=quokka
- 
-**rabbitmq**
-sudo apt-get install rabbitmq-server
-sudo pip3 install pika
-sudo service rabbitmq-server start
-sudo systemctl enable rabbitmq-server
-sudo rabbitmqctl add_user quokkaUser quokkaPass
-sudo rabbitmqctl set_permissions quokkaUser "." "." "."
+**rabbitmq**  
+`sudo apt-get install rabbitmq-server`  
+`sudo pip3 install pika`  
+`sudo service rabbitmq-server start`  
+`sudo systemctl enable rabbitmq-server`  
+`sudo rabbitmqctl add_user quokkaUser quokkaPass`  
+`sudo rabbitmqctl set_permissions quokkaUser "." "." "."`  
  
 
 
