@@ -2,6 +2,8 @@
 
 However, even if you are new to this, you will be able to appreciate how much open source software is out there, and available for use in creating Python applications like quokka.
 
+> _Note: the information below was created by me, as a reminder to myself what software I needed, in order to build quokka on new VMs. It isn't a set of specific steps (you can see comments I make here or there), although it can be used as a guide for building your system. I have used this as a guide for building on both Ubuntu, and Kali (which is a derivative of Xubuntu) versions of Linux._
+
 Here's a list of all the software that is installed and used by Quokka:
 
 **apt**:  
