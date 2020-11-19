@@ -42,7 +42,7 @@ There are a number of topics to be explored regarding quokka's implementation, s
 * [Operational overview](https://github.com/chuckablack/quokka/wiki/Operations-Overview)
 * [Discovery](https://github.com/chuckablack/quokka/wiki/Discovery)
 * [Device communication (NAPALM, ncclient, HTTP)](https://github.com/chuckablack/quokka/wiki/Device-Communication)
-* [Device monitoring threads (device status and compliance)](https://github.com/chuckablack/quokka/qiki/Device-Monitoring)
+* [Device monitoring threads (device status and compliance)](https://github.com/chuckablack/quokka/wiki/Device-Monitoring)
 * Host monitoring thread
 * Service monitoring thread (HTTP, DNS, NTP)
 * REST API (user interface, devices, workers)
