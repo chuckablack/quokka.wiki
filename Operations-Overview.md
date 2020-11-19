@@ -36,3 +36,10 @@ So, as alluded to in the sentence above, the following actions will cause quokka
   * Worker: Quokka workers send heartbeat messages to Quokka, letting quokka know it is alive, and in some cases, retrieving commands to execute
   * Capture/Portscan/Traceroute: Quokka receive results of packet captures, port scans, and traceroutes, via this REST API
   * Device: Certain device types, e.g. my simulated SDWAN devices, can communicate only using the REST API, sending heartbeats, receiving commands, etc.
+
+* **Monitoring**: Quokka spawns a number of monitoring threads when it starts, and these run all the time, as long as the quokka server is up. These threads run at specific "intervals" which are configurable, e.g. every 5 minutes, every hour, etc. These monitoring threads include:
+
+  * **Device Monitoring**: This includes two different threads, on for monitoring device status (availability, response time, CPU and memory utilization), as well another thread for monitoring compliance (software version and configuration).
+  * **Host Monitoring**: The host monitoring thread attempts to ping the hosts, and records their availability and response time.
+  * **Service Monitoring**: The service monitoring thread attempts to access the defined services, using mechanisms appropriate for the service (e.g. for HTTP, making an HTTP request; for NTP, making an NTP request, for DNS, making a DNS request). Currently only these services are implemented, but more could be added.
+  * **Summaries**: Every hour, at the top of the hour, the summaries thread will gather response time and availability information, average them for the hour, and save those summaries in the DB.
