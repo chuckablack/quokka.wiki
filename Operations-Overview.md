@@ -32,10 +32,10 @@ So, as alluded to in the sentence above, the following actions will cause quokka
 
 * **REST APIs**: Quokka has multiple types of REST APIs:
 
-  * UI: Quokka has a full set of REST APIs for allowing the UI to get information about devices, hosts, services, status, summaries, etc.
-  * Worker: Quokka workers send heartbeat messages to Quokka, letting quokka know it is alive, and in some cases, retrieving commands to execute
-  * Capture/Portscan/Traceroute: Quokka receive results of packet captures, port scans, and traceroutes, via this REST API
-  * Device: Certain device types, e.g. my simulated SDWAN devices, can communicate only using the REST API, sending heartbeats, receiving commands, etc.
+  * **UI**: Quokka has a full set of REST APIs for allowing the UI to get information about devices, hosts, services, status, summaries, etc.
+  * **Worker**: Quokka workers send heartbeat messages to Quokka, letting quokka know it is alive, and in some cases, retrieving commands to execute
+  * **Capture/Portscan/Traceroute**: Quokka receive results of packet captures, port scans, and traceroutes, via this REST API
+  * **Device**: Certain device types, e.g. my simulated SDWAN devices, can communicate only using the REST API, sending heartbeats, receiving commands, etc.
 
 * **Monitoring**: Quokka spawns a number of monitoring threads when it starts, and these run all the time, as long as the quokka server is up. These threads run at specific "intervals" which are configurable, e.g. every 5 minutes, every hour, etc. These monitoring threads include:
 
