@@ -1,6 +1,10 @@
-Before we begin looking at the quokka implementation:
+## Preamble
+Before we begin looking at the quokka implementation, here are a couple overriding principles I've tried to follow in developing quokka:
 
-> _The first thing to be aware of is that the basic quokka functionality was implemented by me in only three weeks. Admittedly I've been doing this all my life - however, the point to take away is that a huge amount of the code here comes from open source. So, do not worry that quokka is too much for you. Besides, **anything** you learn from this implementation, will help to bolster your knowledge and understanding of programming._
+* **Simplicity**: Wherever possible, I have attempted to implement quokka in the simplest manner possible. “Everything should be made as simple as possible, but no simpler,” is a quote attributed to Einstein, and with which I totally concur. So if you see something implemented in a particular way, feel free to critique, but also remember that perhaps I was just looking for the _simplest_ solution.
+* **Teachability**: In the same manner, recall that quokka has been built for the purpose of teaching people how to write code. If I've avoided using a technique or implementing a feature, perhaps it is because it didn't lend to the goal of this software being used to teach people how to become programmers.
+
+Something else of which you should be aware, in case you are in danger of being overwhelmed by the thought of writing all this code: the basic quokka functionality was implemented by me in only three weeks. Admittedly I've been doing this all my life - however, the point to take away is that a huge amount of the code here comes from open source. So, do not worry that quokka is too much for you. Besides, **anything** you learn from this implementation, will help to bolster your knowledge and understanding of programming._
 
 So without further ado, let's look at the implementation.
 
@@ -28,3 +32,19 @@ As mentioned earlier, quokka benefits from open source software for much of its 
 * **ncclient**: Sometimes NAPALM doesn't support NETCONF where it might be desired, so quokka has the ability to do certain things via the ncclient library.
 * **scapy**: Fortunately, "scapy" is easier to use than pronounce (I'm still not sure which is correct). Scapy is a useful set of Python functions for doing things such as packet capture and traceroute (which quokka uses), and even goes so far as to allow injecting packets into the network.
 * **nmap**: Nmap is a tool, like scapy, that allows quokka to perform functions very similar to what scapy does. For quokka, we are using nmap for port scanning.
+
+The following image shows how some of these open source libraries are used in quokka:
+
+[[images/quokka-open-source.png]]
+
+There are a number of topics to be explored regarding quokka's implementation, such as:
+
+* [Operational overview](https://github.com/chuckablack/quokka/wiki/Operations-Overview)
+* [Discovery](https://github.com/chuckablack/quokka/wiki/Discovery)
+* [Device communication (NAPALM, ncclient, HTTP)](https://github.com/chuckablack/quokka/wiki/Device-Communication)
+* [Device monitoring threads (device status and compliance)](https://github.com/chuckablack/quokka/wiki/Device-Monitoring)
+* Host monitoring thread
+* Service monitoring thread (HTTP, DNS, NTP)
+* REST API (user interface, devices, workers)
+* Database tables (devices, hosts, services, status, summaries, configurations, workers, diagnostics replies)
+* Worker communication (messaging e.g. rabbitmq, HTTP)

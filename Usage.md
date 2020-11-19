@@ -1,5 +1,7 @@
 This section describes what quokka does, and how to use it.
 
+>_Note: if you are using the quokka OVA and want information about how to use it, go here: [quokka ova](https://github.com/chuckablack/quokka/wiki/OVA)_
+
 ***
 
 ## Overview of Features

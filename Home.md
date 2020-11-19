@@ -25,4 +25,9 @@ Here's an another example of a quokka screen, showing a traceroute from this loc
 Let's begin looking into quokka. Here are the links to the Usage and Implementation sections of this documentation:
 
 * [**Usage**](https://github.com/chuckablack/quokka/wiki/Usage)
-* [**Implementation**](https://github.com/chuckablack/quokka/wiki/Implementation)
+* [**Implementation (quokka server)**](https://github.com/chuckablack/quokka/wiki/Implementation)
+* [**Implementation (quokka UI)**](https://github.com/chuckablack/quokka/wiki/UI-Implementation)
+
+Additionally, if you are interested in how I built the Quokka VM - in other words, the software that I loaded onto the system, which serves to perform functionality that quokka uses (flask, sqlalchemy, react, etc.), you can find a link to the current list below:
+
+* [**Quokka VM: installed software**](https://github.com/chuckablack/quokka/wiki/Quokka-VM-Installed-Software)
