@@ -26,3 +26,9 @@ As part of rendering this page, the quokka JavaScript code makes a request to th
 Eventually, the devices data is retrieved by the quokka server from the DB, and the devices REST request is returned to the UI, with all the devices data. When this happens, the JavaScript code receives the data, updates its copy of the data for that page, and this triggers the React code to update the page with the data that has been retrieved.
 
 The main thing to be aware of here is that the UI pages and data are coming from two different sources - this is how modern UIs are being built. The main Python part of all this is of course the quokka server's REST APIs, and everything else that happens in accordance with the requests that are received.
+
+### Asynchronicity (asynchronousness?) in JavaScript
+
+The asynchronous capabilities and nature of JavaScript is well-suited to user interfaces, where blocking (i.e. waiting) for long periods of time while an action completes, is not desirable. So, when you examine the code in the quokka UI, you will see this behavior in action.
+
+In general what this means is that in React, the page will get initially rendered, and then quokka-ui will fire off a request to the quokka server, asking for data. The UI is rendered completely - text, tables, buttons, etc - but with no data (e.g. list of devices, hosts, services, or status data). When the REST call to the quokka server is complete and the data returns, it gets rendered into the web page. 
