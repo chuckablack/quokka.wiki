@@ -9,3 +9,5 @@ At the same time that monitoring is done, quokka records the results in an assoc
 [[images/quokka-monitoring-status.png]]
 
 As can be seen when comparing these two images, the functionality that runs to collect the information is the same for recording the current state, as for recording the timestamped data. Effectively, in the code, at the same time that the current information is stored, a record of this information, along with timestamp, is stored in the status table.
+
+> _Note: the images here are simplified to convey the important parts, without becoming confusing. More details can be seen in specific pages, and of course, the documentation that never lies - the code. :-)
