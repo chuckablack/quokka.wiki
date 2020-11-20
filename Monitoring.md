@@ -22,3 +22,4 @@ And so, monitoring is not done by the quokka server making a request down to the
 
 The following diagram shows this type of monitoring:
 
+[[images/quokka-device-monitor-rest.png]]
