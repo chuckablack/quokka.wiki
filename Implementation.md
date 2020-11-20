@@ -43,7 +43,7 @@ There are a number of topics to be explored regarding quokka's implementation, s
 * [Discovery](https://github.com/chuckablack/quokka/wiki/Discovery)
 * [Device communication (NAPALM, ncclient, HTTP)](https://github.com/chuckablack/quokka/wiki/Device-Communication)
 * [Device monitoring threads (device status and compliance)](https://github.com/chuckablack/quokka/wiki/Device-Monitoring)
-* Host monitoring thread
+* [Host monitoring thread](https://github.com/chuckablack/quokka/wiki/Host-Monitoring)
 * Service monitoring thread (HTTP, DNS, NTP)
 * REST API (user interface, devices, workers)
 * Database tables (devices, hosts, services, status, summaries, configurations, workers, diagnostics replies)
