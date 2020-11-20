@@ -16,3 +16,16 @@ In comparison, for devices using NAPALM, the elapsed time from initiation until 
 ### CPU and memory utilization
 
 Some devices are able to provide information about CPU and memory utilization, and NAPALM makes this available when you get the 'facts' for a device. So when monitoring with NAPALM, quokka is able to get this information. Also, in the simulated "SDWAN" devices, I have implemented the random values for cpu and memory, and return those in the "heartbeat" message. Using ncclient, I was unable to figure out how to parse the XML to get those values, and so they are not available.
+
+### Compliance monitoring
+
+Quokka has a separate thread that performs compliance monitoring of devices:
+
+* **Version**: Quokka reads the version of software running on the device, and compares it to a stored 'standard', for that specific device type (based on device vendor and OS). If the version is exactly the same, the device is considered compliant.
+* **Configuration**: Quokka uses NAPALM's configuration functionality to compare the current configuration, to the 'standard' that is stored for that specific device type (vendor and OS). If the 'diff' of these configurations is empty, the configuration is considered to be compliant.
+
+**Important**: The intention of this software in quokka is fairly clear, but unfortunately, it can be messy, and this functionality in quokka can get out of date, and sometimes I've noticed that NAPALM's "diff" functionality gives unexpected results. See below:
+
+> _Note: Version comparisons can be tricky, since they sometimes require parsing. E.g. for the Cisco CSR devices in the sandbox, the software version is a pretty long string, e.g. "Virtual XE Software (X86_64_LINUX_IOSD-UNIVERSALK9-M), Version 16.9.3, RELEASE SOFTWARE (fc2)", whereas for the Nexus device it is merely "9.3(3)"._
+
+> _Note: Configuration comparisons done by NAPALM have not always worked as I expected - in fact, it seems like NAPALM gets confused by some of the 'message' values in the Cisco sandbox devices. So this functionality for comparison is perhaps a good start, but more work needs to be done._
