@@ -6,5 +6,5 @@ The database type chosen for holding this data is SQL. Quokka has been tested wi
 
 SQL databases are considered "relational", in that different tables can hold separate, but related, information, and functionality is often implemented when multiple tables are "joined". However, quokka chooses to keep things as simple as possible, so relationships are few, generally in the form of a main table (e.g. devices) being referenced in a time-series data table (e.g. device-status).
 
-### SQLalchemy
+### SQLAlchemy
 
