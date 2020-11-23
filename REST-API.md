@@ -8,3 +8,11 @@ The quokka server presents a REST API for communication from other entities, to 
 The following image shows the REST APIs, also called "views" in software development terminology:
 
 [[images/rest-apis.png]]
+
+The Flask framework is fundamentally about the creation of a web service, and the ability to create REST endpoints that get called whenever somebody or something makes an HTTP request against Flask's web server. 
+
+The Flask documentation is pretty complete and thorough, so I won't recreate it here. However, I'll provide some information to get the ball rolling. Here are some basics:
+
+* **Decorators**: You use what are called "decorators", which are directives placed right above your REST endpoint definition, that tell Python the actual URI (e.g. "/ui/devices") that maps onto a specific endpoint implementation.
+* **Endpoints**: The endpoints themselves are just Python functions (e.g. "def devices():", with code to handle all the parts of the HTTP request.
+* **Query parameters**: Flask provides a way to get at the query parameters from the HTTP request, by referencing the request. In this way, we are able e.g. to get the ID or name of the device being requested, get the filter data for the packet capture, etc.
