@@ -18,3 +18,9 @@ The Flask documentation is pretty complete and thorough, so I won't recreate it 
 * **Query parameters**: Flask provides a way to get at the query parameters from the HTTP request, by referencing the request. In this way, we are able e.g. to get the ID or name of the device being requested, get the filter data for the packet capture, etc.
 
 > _Note regarding capture/portscan/traceroute views: Be sure to understand the difference between the views that are used to initiate are retrieve capture, portscan, and traceroute operations, which are in the UI views, with the views used by workers for reporting data back from the packet capture or portscan or traceroute operation, which are in the views for those operations (e.g. capture_views.py is used by a remote worker to report captured packets to quokka, to be stored in the DB)._
+
+### Benefits of this design for UI
+
+One of the key advantages of this type of implementation regarding the UI-based REST calls, is that one can build the quokka UI using any technology desired - i.e. **you do not need to use Flask to deliver web pages and the like**. This mean that, as some have done, you can build your own UI on top of quokka, merely grabbing the data via the REST APIs for user interface functionality.
+
+This decoupling of the UI from the server itself follows the pattern of loose coupling, which allows there to be multiple different implementations of the various parts (in this case UI vs server). In the future, I may even consider re-implementing the UI using something such as Angular, or a newer framework that may appear in the future.
