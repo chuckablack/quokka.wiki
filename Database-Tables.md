@@ -45,4 +45,4 @@ This will remove the DB entirely, and then will create a new and completely empt
 
 * **Reset**: In the quokka UI, at the top left there is a menu that allows you to selectively delete specific data - devices, hosts, services, events, etc. Selecting one of these will delete the existing data for whatever was selected.
 
-> _Note: This functionality was added more as a demonstration of the menu functionality, than anything really pragmatic, so there may or may not be issues with the implementation. The last time I tested it, it worked - but that's all I can say at this time! :-)
+> _Note: This functionality was added more as a demonstration of the menu functionality, than anything really pragmatic, so there may or may not be issues with the implementation. The last time I tested it, it worked - but that's all I can say at this time!_ :-)
