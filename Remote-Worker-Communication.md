@@ -14,3 +14,11 @@ As external Python programs, there needed to be a means of communication between
 
 * **quokka --> capture-worker**: This would use a messaging tool, in our case 'rabbitmq', which is a popular messaging service. There is one message, sent from quokka to the capture-worker, instructing it to begin packet capture.
 * **capture-worker --> quokka**: This would use HTTP, sending captured packets to the quokka server, as each packet is received.
+
+### "Remote" workers
+
+Because of this implementation, the capability to run these workers on different systems was a possibility. Messaging functionality like rabbitmq has the ability to pass messages across different systems, since part of the 'destination' is the IP address to which the message is being sent. So, sending commands to capture packets (or later, to initiate port scans or traceroutes) would naturally be supported if the worker was running on a remote system.
+
+For communication of result data back to the quokka server, HTTP by its very nature is designed to be communication between different systems, so that was also always possible. And so, these workers are able to run remotely.
+
+The following diagram shows the mechanics of a remote worker:
