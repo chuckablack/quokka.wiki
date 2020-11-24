@@ -24,3 +24,5 @@ For communication of result data back to the quokka server, HTTP by its very nat
 The following diagram shows the mechanics of a remote worker:
 
 [[images/remote-worker.png]]
+
+In the image above, the user initiates a request (packet capture, extended port scan, traceroute). This request gets put onto the message bus (rabbitmq), and sent to the remote worker. The worker is always listening on the message queue for requests; once received, it performs the operation, and sends the results back to the quokka server using HTTP. Quokka receives the response data, stores it in the database, and eventually the UI retrieves the new data and displays it for the user.
