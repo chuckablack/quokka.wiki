@@ -47,5 +47,5 @@ There are a number of topics to be explored regarding quokka's implementation, s
   * [Host monitoring thread](https://github.com/chuckablack/quokka/wiki/Host-Monitoring)
   * [Service monitoring thread (HTTP, DNS, NTP)](https://github.com/chuckablack/quokka/wiki/Service-Monitoring)
 * [REST API (user interface, devices, workers)](https://github.com/chuckablack/quokka/wiki/REST-API)
-* Database tables (devices, hosts, services, status, summaries, configurations, workers, diagnostics replies)
+* [Database tables (devices, hosts, services, status, summaries, configurations, workers, diagnostics replies)](https://github.com/chuckablack/quokka/wiki/Database-Tables)
 * Worker communication (messaging e.g. rabbitmq, HTTP)
