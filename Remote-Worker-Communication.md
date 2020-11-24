@@ -12,5 +12,5 @@ Remote workers were created out of necessity - the functionality required by eit
 
 As external Python programs, there needed to be a means of communication between the quokka server, and these external programs. Initially, quokka opted to use two separate communication methods, in significant part due to the nature of the first such functionality, packet capture:
 
-* quokka --> capture-worker: This would use a messaging tool, in our case 'rabbitmq', which is a popular messaging service. There is one message, sent from quokka to the capture-worker, instructing it to begin packet capture.
-* capture-worker --> quokka: This would use HTTP, sending captured packets to the quokka server, as each packet is received.
+* **quokka --> capture-worker**: This would use a messaging tool, in our case 'rabbitmq', which is a popular messaging service. There is one message, sent from quokka to the capture-worker, instructing it to begin packet capture.
+* **capture-worker --> quokka**: This would use HTTP, sending captured packets to the quokka server, as each packet is received.
