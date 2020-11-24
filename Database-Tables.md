@@ -46,3 +46,25 @@ This will remove the DB entirely, and then will create a new and completely empt
 * **Reset**: In the quokka UI, at the top left there is a menu that allows you to selectively delete specific data - devices, hosts, services, events, etc. Selecting one of these will delete the existing data for whatever was selected.
 
 > _Note: This functionality was added more as a demonstration of the menu functionality, than anything really pragmatic, so there may or may not be issues with the implementation. The last time I tested it, it worked - but that's all I can say at this time!_ :-)
+
+### DB maintenance
+
+In a 'real' implementation and production environment, the continual gathering of time-series data, events, packet captures, etc., could pose a problem, and ultimately eat of all disk space on the quokka server. In my own environment, running on a laptop 100% of the time, quokka data doesn't even make a minor dent in the disk space usage; but in a real environment, this could become an issue.
+
+Therefore, quokka has a DB maintenance task, which runs every hour, and trims data from the tables mentioned above. The process is generally as follows:
+
+* Query the table for records older than a certain age (e.g. older than 2 hours for status data, older than 24 hours for diagnostic results)
+* Delete any records that match the query above
+
+This is entirely arbitrary of course, and could be made configurable. A couple notes to address questions you may have:
+
+* I am not trimming events - these last forever or until manually deleted.
+* I can trim status data after two hours because currently, because by default we are only displaying the last 30 datapoints, and we are getting status every minute (that's 120 datapoints for two hours). Also, we summarize the data (for hosts and services), and we maintain that data forever.
+
+### Command table
+
+You may notice a table called "Command". This is where commands are stored, that need to be given to remote workers that are connected to the quokka server via HTTP (i.e. the direction is from the remote worker, to the quokka server, sending heartbeat, and saying "do you have any commands for me?").
+
+In that situation, the way it works is that the user requests an operation such as packet capture, portscan, or traceroute; if the remote worker is configured to use HTTP for communication, then we put the command into the command table. When the worker does the heartbeat, the quokka server checks for outstanding commands, and if any exist, sends it down to the worker with the HTTP response.
+
+This is described in more detail in the page describing workers, but the point here is simply that the "command" table gets trimmed of commands that are greater than 24 hours old.
