@@ -22,3 +22,5 @@ Because of this implementation, the capability to run these workers on different
 For communication of result data back to the quokka server, HTTP by its very nature is designed to be communication between different systems, so that was also always possible. And so, these workers are able to run remotely.
 
 The following diagram shows the mechanics of a remote worker:
+
+[[images/remote-worker.png]]
