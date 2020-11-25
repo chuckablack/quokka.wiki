@@ -26,3 +26,9 @@ The following diagram shows the mechanics of a remote worker:
 [[images/remote-worker.png]]
 
 In the image above, the user initiates a request (packet capture, extended port scan, traceroute). This request gets put onto the message bus (rabbitmq), and sent to the remote worker. The worker is always listening on the message queue for requests; once received, it performs the operation, and sends the results back to the quokka server using HTTP. Quokka receives the response data, stores it in the database, and eventually the UI retrieves the new data and displays it for the user.
+
+### Using HTTP rather than messages
+
+In some situations, it may be impossible to implement a messaging service such as rabbitmq. For example, rabbitmq uses port 5672; if you are running inside an organization that blocks most traffic, you may need to poke a hole in a firewall in order to allow port 5672 traffic. Or, if your workers are separated from the quokka server by the public internet, you may not even be able to get port 5672 traffic between the remote worker and the quokka server.
+
+In these situations, another mechanism is required. Thus, **quokka supports the use of HTTP for delivery of commands to remote workers**.
