@@ -32,3 +32,7 @@ In the image above, the user initiates a request (packet capture, extended port 
 In some situations, it may be impossible to implement a messaging service such as rabbitmq. For example, rabbitmq uses port 5672; if you are running inside an organization that blocks most traffic, you may need to poke a hole in a firewall in order to allow port 5672 traffic. Or, if your workers are separated from the quokka server by the public internet, you may not even be able to get port 5672 traffic between the remote worker and the quokka server.
 
 In these situations, another mechanism is required. Thus, **quokka supports the use of HTTP for delivery of commands to remote workers**.
+
+The following figure shows remote worker using HTTP to receive commands waiting to be delivered:
+
+[[images/remote-worker-http.png]]
