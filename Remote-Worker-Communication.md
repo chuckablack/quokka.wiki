@@ -36,3 +36,7 @@ In these situations, another mechanism is required. Thus, **quokka supports the 
 The following figure shows remote worker using HTTP to receive commands waiting to be delivered:
 
 [[images/remote-worker-http.png]]
+
+In this image above, you can see the worker 'heartbeat', which is present for all workers (including those using messaging, described earlier). However in this case, the heartbeat does more than just report status; it also checks to see if there are any outstanding, undelivered 'commands' for this remote worker.
+
+If any commands are found in the DB, they are copied into the heartbeat reply, and the worker will receive these and execute them as directed. Thus, packet capture or port scan or traceroute commands are delivered to remote workers that are using HTTP as their command-delivery mechanism.
