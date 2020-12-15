@@ -88,4 +88,4 @@ In greater detail:
 * [Events](https://github.com/chuckablack/quokka/wiki/Events)
 * [Configuration](https://github.com/chuckablack/quokka/wiki/Configuration)
 * [Remote workers](https://github.com/chuckablack/quokka/wiki/Remote-Workers)
-* [Running quokka](https://github.com/chuckablack/quokka/wiki/Running-Quokka)
+* [Running quokka components](https://github.com/chuckablack/quokka/wiki/Running-Quokka-Components)
