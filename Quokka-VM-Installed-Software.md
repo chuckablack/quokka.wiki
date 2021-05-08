@@ -62,8 +62,7 @@ Here's a list of all the software that is installed and used by Quokka:
 `npm install material-table`  
 `npm install typeface-roboto`  
 `npm install react-diff-viewer`  
-`npm install dns`  
-`npm install dgram`  
+
 
 **postgres**:  
 `sudo service postgresql start`  
