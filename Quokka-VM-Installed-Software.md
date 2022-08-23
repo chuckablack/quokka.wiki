@@ -39,7 +39,7 @@ Here's a list of all the software that is installed and used by Quokka:
 `sudo pip3 install scapy`  
 `sudo pip3 install pika`    
 `sudo pip3 install scapy2dict`  
-`sudo pip3 install python-nmap` 
+`sudo pip3 install python-nmap`    
 `sudo pip3 install pymongo`    
 `sudo pip3 install flask_restx`    
 `sudo pip3 install flask_limiter`    
